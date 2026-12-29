@@ -5,6 +5,10 @@ own 68000 code running on [cd32kit](https://github.com/vs-sr-dev/cd32kit), a
 small CD32 written for this. What is known of the disc and of the game's formats
 is in [cd32-powerdrive-doc](https://github.com/vs-sr-dev/cd32-powerdrive-doc).
 
+The original program runs as it is on the disc, interpreted: this is not a static
+recompilation, and neither the repository nor the program built from it holds any of
+the game's code.
+
 ## BYOA — Bring Your Own Assets
 
 This repository contains **tools only**. No game data, no executables, no
